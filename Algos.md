@@ -23,9 +23,11 @@ This is the algorithm that we used in our chat to secure texting.
 
 ### Rabin Cryptosystem
 The Rabin cryptosystem is an asymmetric cryptographic technique
+
 Advantages:
 For encryption, a square modulo n must be calculated (in this aspect is more efficient than RSA)
 It has been proven that decoding the Rabin cryptosystem is equivalent to the integer factorization problem, which grants its security
+
 Disadvantages:
 Decrypting produces three false results in addition to the correct one, so that the correct result must be defined by further verification
 Disambiguation introduces additional computational costs
